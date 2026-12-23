@@ -3,6 +3,8 @@
 Obsidian plugin that shows the headings of the current note as a folder-style tree in a modal.
 現在のノートのヘッダー構成をフォルダツリー形式でモーダル表示するプラグインです。
 
+![Header Tree Modal demo](docs/images/demo.gif)
+
 ## 機能
 
 - ヘッダーをツリー表示(初期状態は最上位のヘッダーのみ)
