@@ -1,0 +1,10 @@
+{
+  "id": "header-tree-modal",
+  "name": "Header Tree Modal",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Show the headings of the current note as a filterable folder-style tree in a modal, with jump and section preview.",
+  "author": "oganii",
+  "authorUrl": "https://github.com/oganii",
+  "isDesktopOnly": false
+}

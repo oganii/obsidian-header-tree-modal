@@ -1,0 +1,113 @@
+.htm-modal {
+  max-width: 98vw;
+}
+.htm-resize-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 10px;
+  cursor: ew-resize;
+  z-index: 10;
+  touch-action: none;
+}
+.htm-resize-left {
+  left: -5px;
+}
+.htm-resize-right {
+  right: -5px;
+}
+.htm-resize-handle:hover {
+  background: var(--interactive-accent);
+  opacity: 0.4;
+}
+.htm-modal .modal-content {
+  padding: 0;
+}
+.htm-input {
+  width: 100%;
+  margin-bottom: 8px;
+}
+.htm-body {
+  display: flex;
+  gap: 12px;
+  height: 60vh;
+}
+.htm-tree {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-y: auto;
+}
+.htm-preview {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-y: auto;
+  border-left: 1px solid var(--background-modifier-border);
+  padding-left: 12px;
+}
+.htm-no-preview .htm-preview,
+.htm-no-preview .htm-splitter {
+  display: none;
+}
+.htm-splitter {
+  flex: none;
+  width: 6px;
+  margin: 0 -9px;
+  cursor: col-resize;
+  touch-action: none;
+  z-index: 5;
+}
+.htm-splitter:hover {
+  background: var(--interactive-accent);
+  opacity: 0.4;
+}
+.htm-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.htm-item:hover {
+  background: var(--background-modifier-hover);
+}
+.htm-item.is-selected {
+  background: var(--background-modifier-active-hover);
+  outline: 1px solid var(--interactive-accent);
+}
+.htm-item.is-context {
+  color: var(--text-faint);
+}
+.htm-caret {
+  display: inline-block;
+  width: 1em;
+  flex: none;
+  text-align: center;
+  color: var(--text-muted);
+}
+.htm-level {
+  flex: none;
+  font-size: var(--font-smallest);
+  color: var(--text-faint);
+  min-width: 1.6em;
+}
+.htm-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.htm-text mark {
+  background: var(--text-highlight-bg);
+  color: inherit;
+}
+.htm-empty {
+  color: var(--text-faint);
+  padding: 8px;
+}
+.htm-hint {
+  margin-top: 6px;
+  font-size: var(--font-smallest);
+  color: var(--text-faint);
+}
